@@ -1,0 +1,24 @@
+Chapter 1: Introduction to AI
+What is Artificial Intelligence?
+History of AI
+Current applications of AI
+
+Chapter 2: Machine Learning Basics
+Supervised learning
+Unsupervised learning
+Reinforcement learning
+
+Chapter 3: Deep Learning Fundamentals
+Neural networks
+Backpropagation
+Convolutional neural networks
+
+Chapter 4: Natural Language Processing
+Text preprocessing
+Word embeddings
+Transformer models
+
+Chapter 5: Future of AI
+Ethical considerations
+AI in healthcare
+Future trends
